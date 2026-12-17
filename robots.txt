@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kodexdigitalstudio.github.io/kodex-project-teknoflair/sitemap.xml
